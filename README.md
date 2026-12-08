@@ -6,7 +6,7 @@ Laravel Rust counterpart of [tucker-eric/eloquentfilter](https://github.com/Tuck
 Eric Tucker, MIT licensed): map the keys of a request's query string to filter methods on a model, filter by relations,
 paginate with the filters kept in the page links, and generate filter files with `model:filter`.
 
-> **Beta notice.** Laravel Rust (`laravel-rust` 0.1.x and 0.2.x) is in beta and its API may change before 1.0. All framework code
+> **Beta notice.** Laravel Rust (`laravel-rust` 0.1.x to 0.3.x) is in beta and its API may change before 1.0. All framework code
 > lives in the `integration` module behind the `laravel` feature, so a framework change only touches that layer. The
 > filter engine (`ModelFilter`, `Input`, `Relation`) does not depend on the framework.
 
